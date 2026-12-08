@@ -1,0 +1,4 @@
+# 乱码输入法：只改上屏，其余全部保持小狼毫原生行为
+# 不想要了就删掉本文件，或跑 uninstall.ps1
+patch:
+  "engine/processors/@before 0": lua_processor@*mojibake_commit

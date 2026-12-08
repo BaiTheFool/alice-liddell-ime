@@ -1,0 +1,15 @@
+# 构建产物与本地环境
+installer/dist/
+installer/weasel-installer.exe
+installer/*.bmp.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
